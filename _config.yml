@@ -1,0 +1,12 @@
+title: Zeeshan Ahmad | Shopify SEO Expert
+email: zeeshanahmed.seo@gmail.com
+description: Shopify SEO strategies to grow organic traffic, rankings and ecommerce sales.
+url: ""
+baseurl: ""
+markdown: kramdown
+permalink: /blog/:title/
+plugins: []
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
