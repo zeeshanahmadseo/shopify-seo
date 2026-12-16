@@ -49,7 +49,7 @@ Some stores get better value from a few weeks of their own work than from a reta
 - Titles, meta descriptions and product descriptions are still defaults or copied from suppliers. This is the cheapest work to do yourself, and finishing it means a specialist can spend their hours on harder problems.
 - Nobody can implement recommendations. Advice that sits in a document for six months is money wasted, so decide who will make the changes before you pay for the plan.
 
-My [Shopify SEO starter guide]({{ '/blog/shopify-seo-a-practical-starter-guide-for-store-owners/' | relative_url }}) walks through the foundations in order. Work through them, give the store a few months of data, and then revisit the question.
+My [Shopify SEO starter guide]({{ '/blog/shopify-seo-starter-guide/' | relative_url }}) walks through the foundations in order. Work through them, give the store a few months of data, and then revisit the question.
 
 ## Freelance specialist, agency or developer: who fits which problem
 
