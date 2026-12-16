@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zeeshanahmadseo.github.io/shopify-seo/sitemap.xml
