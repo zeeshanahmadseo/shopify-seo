@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "Shopify SEO: A Practical Starter Guide for Store Owners"
+seo_title: "Shopify SEO Guide for Store Owners | Zeeshan Ahmad"
+description: "A practical Shopify SEO guide covering search intent, product and collection pages, technical checks, useful content and performance measurement."
 date: 2026-12-10
 image: /assets/images/shopify-store.jpg
 image_alt: "Shopify ecommerce workspace"
