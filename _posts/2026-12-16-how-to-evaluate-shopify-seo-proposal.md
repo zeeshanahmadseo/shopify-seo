@@ -6,6 +6,8 @@ h1: "How to Evaluate a Shopify SEO Proposal Before Investing in SEO"
 date: 2026-12-16
 excerpt: "Comparing Shopify SEO proposals? Check the audit, deliverables, implementation, reporting and contract terms before you invest in your Australian store."
 description: "Comparing Shopify SEO proposals? Check the audit, deliverables, implementation, reporting and contract terms before you invest in your Australian store."
+image: "/assets/images/shopify-seo-proposal-evaluation.svg"
+image_alt: "Shopify SEO proposal evaluation with a checklist, analytics dashboard and magnifying glass"
 ---
 
 A good Shopify SEO proposal tells you what is wrong with your store, what will be done about it, who will do the work and how you will judge the outcome. If you can’t answer those four questions after reading it, you aren’t ready to sign, however reasonable the monthly fee looks.
