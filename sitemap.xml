@@ -1,14 +1,25 @@
 ---
+layout: null
+permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>{{ '/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/blog.html' | absolute_url }}</loc></url>
-  <url><loc>{{ '/contact.html' | absolute_url }}</loc></url>
+  <!-- Indexable static pages -->
+  <url>
+    <loc>{{ '/' | absolute_url | xml_escape }}</loc>
+  </url>
+  <url>
+    <loc>{{ '/blog.html' | absolute_url | xml_escape }}</loc>
+  </url>
+  <url>
+    <loc>{{ '/contact.html' | absolute_url | xml_escape }}</loc>
+  </url>
+
+  <!-- Blog articles generated automatically from the _posts collection -->
   {% for post in site.posts %}
   <url>
-    <loc>{{ post.url | absolute_url }}</loc>
-    <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
+    <loc>{{ post.url | absolute_url | xml_escape }}</loc>
+    <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
   </url>
   {% endfor %}
 </urlset>
