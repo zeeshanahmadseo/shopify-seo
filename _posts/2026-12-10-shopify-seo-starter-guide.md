@@ -2,7 +2,7 @@
 layout: post
 title: "Shopify SEO: A Practical Starter Guide for Store Owners"
 seo_title: "Shopify SEO Guide: A Practical Starting Point"
-description: "A practical Shopify SEO guide for store owners. Learn how to map search intent, improve product and collection pages, check technical SEO and measure progress."
+description: "Shopify SEO guide for store owners: map search intent, improve product pages, check technical SEO and measure organic search progress."
 date: 2026-12-10
 image: /assets/images/shopify-store.jpg
 image_alt: "Shopify ecommerce workspace"
