@@ -4,8 +4,8 @@ title: "How to Evaluate a Shopify SEO Proposal Before Investing in SEO"
 seo_title: "How to Evaluate a Shopify SEO Proposal Before You Invest"
 h1: "How to Evaluate a Shopify SEO Proposal Before Investing in SEO"
 date: 2026-12-16
-excerpt: "Comparing Shopify SEO proposals? Check the audit, deliverables, implementation, reporting and contract terms before you invest in your Australian store."
-description: "Comparing Shopify SEO proposals? Check the audit, deliverables, implementation, reporting and contract terms before you invest in your Australian store."
+excerpt: "Compare Shopify SEO proposals by checking audits, deliverables, implementation, reporting, fees and contract terms before investing."
+description: "Compare Shopify SEO proposals by checking audits, deliverables, implementation, reporting, fees and contract terms before investing."
 image: "/assets/images/shopify-seo-proposal-evaluation.svg"
 image_alt: "Shopify SEO proposal evaluation with a checklist, analytics dashboard and magnifying glass"
 ---
