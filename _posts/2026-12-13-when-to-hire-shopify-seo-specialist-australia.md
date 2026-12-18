@@ -66,7 +66,7 @@ A freelancer isn’t automatically the cheaper route, either. Compare how many h
 
 ## What a Shopify SEO specialist costs in Australia
 
-Prices vary widely, and most published figures come from agencies rather than freelancers, so treat them as benchmarks rather than quotes. Shout Digital’s 2026 guide puts typical monthly retainers between $1,500 and $10,000 or more. BFJ, a Brisbane agency, reviewed ten Australian agencies’ published packages in December 2026 and reports SEO consulting at roughly $150 to $300 an hour and one-off audits at $2,000 to $5,000. Confirm whether any quote includes GST, because agencies don’t all present it the same way.
+There is no reliable single price for Shopify SEO in Australia. Fees depend on the store’s catalogue size, technical condition, competition, the amount of content required and whether implementation is included. A one-off audit, hourly consulting and ongoing monthly support are different services, so compare like with like rather than treating a broad market range as a quote. Ask each provider for an itemised scope, estimated hours, deliverables, GST treatment, developer costs and any extra tool or app fees. If a provider gives you a price before understanding the store, ask what assumptions that price is based on.
 
 Two habits keep those numbers in perspective. First, consider a one-off audit before committing to a monthly fee. Paying monthly before anyone has established what’s actually wrong is the wrong order. Second, judge the fee against the gross profit organic orders could realistically add, not against revenue. A retainer has to be recovered from margin.
 
