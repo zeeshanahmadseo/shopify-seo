@@ -99,3 +99,5 @@ You do not need to change every page at once. Start with a small group of import
 ## Need a second opinion on your Shopify store?
 
 If you want help deciding what to prioritise, [get in touch]({{ '/contact.html' | relative_url }}) with your store URL and a short description of your goals. I can review the situation and explain which areas may need attention. There is no guaranteed ranking position; the aim is to make sound improvements that help the right customers find and use your store.
+
+If you are deciding whether to bring in specialist support, read [when an Australian Shopify business should hire an SEO specialist]({{ '/blog/when-to-hire-shopify-seo-specialist-australia/' | relative_url }}). Before choosing a provider, use the [Shopify SEO proposal evaluation checklist]({{ '/blog/how-to-evaluate-shopify-seo-proposal/' | relative_url }}) to compare the scope, implementation and reporting.
