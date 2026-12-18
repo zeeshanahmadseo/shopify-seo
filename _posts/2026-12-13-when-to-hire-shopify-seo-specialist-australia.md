@@ -4,8 +4,8 @@ title: "When Should an Australian Shopify Business Hire an SEO Specialist?"
 seo_title: "When to Hire a Shopify SEO Specialist in Australia"
 h1: "When Should an Australian Shopify Business Hire an SEO Specialist?"
 date: 2026-12-13
-excerpt: "Wondering when to hire a Shopify SEO specialist in Australia? See the signs it’s time, when to wait, and what Australian stores typically budget."
-description: "Wondering when to hire a Shopify SEO specialist in Australia? See the signs it’s time, when to wait, and what Australian stores typically budget."
+excerpt: "Learn when Australian Shopify stores should hire an SEO specialist, when to wait, what to budget and how to assess the right support."
+description: "Learn when Australian Shopify stores should hire an SEO specialist, when to wait, what to budget and how to assess the right support."
 ---
 
 Hire a Shopify SEO specialist when organic search already contributes to your sales and your own efforts have stopped moving it, or when a major change to your store puts that traffic at risk. Wait if the store is brand new, the basics aren’t done yet, or nobody has the capacity to act on the advice you’d be paying for.
