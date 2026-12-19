@@ -70,8 +70,8 @@ Find out who does the work, too. With a freelancer, the person on the call is us
 
 Take this table to your calls. Speak to two or three candidates using the same questions so their answers are easy to compare.
 
-<div class="table-responsive">
-  <table>
+<div class="comparison-table-wrap">
+  <table class="comparison-table">
     <thead>
       <tr>
         <th scope="col">Check</th>
