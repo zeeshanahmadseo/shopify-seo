@@ -44,3 +44,28 @@
 .footer-social a:hover{background:#138b22;border-color:#138b22;transform:translateY(-2px)}
 .footer-social svg{display:block;width:17px;height:17px;fill:currentColor}
 @media(max-width:760px){.footer-social{justify-content:center}}
+
+
+/* Mobile layout for the Shopify SEO hiring guide only */
+@media(max-width:620px){
+  .article-section--hire-guide{padding:28px 0 46px}
+  .article-section--hire-guide .article-content{width:100%;max-width:none;min-width:0}
+  .article-section--hire-guide .article-cover{height:auto;max-height:none;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:22px}
+  .article-section--hire-guide .article-content p,
+  .article-section--hire-guide .article-content li{font-size:15px;line-height:1.75;overflow-wrap:anywhere}
+  .article-section--hire-guide .article-content h2{font-size:23px;line-height:1.25;letter-spacing:-.45px;margin-top:29px}
+  .article-section--hire-guide .article-content h3{font-size:18px;line-height:1.35}
+  .article-section--hire-guide .comparison-table-wrap{overflow:visible;border:0;border-radius:0;background:transparent;box-shadow:none}
+  .article-section--hire-guide .comparison-table{display:block;width:100%;min-width:0;font-size:13px}
+  .article-section--hire-guide .comparison-table thead{display:none}
+  .article-section--hire-guide .comparison-table tbody{display:grid;gap:12px}
+  .article-section--hire-guide .comparison-table tr{display:grid;grid-template-columns:1fr;border:1px solid #dce8de;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 5px 16px rgba(16,45,34,.05)}
+  .article-section--hire-guide .comparison-table tbody th,
+  .article-section--hire-guide .comparison-table tbody td{display:block;width:100%;padding:12px 14px;border:0;border-bottom:1px solid #e7eee8;text-align:left;overflow-wrap:anywhere}
+  .article-section--hire-guide .comparison-table tbody th{font-size:14px;background:#edf6ed}
+  .article-section--hire-guide .comparison-table tbody td:before{display:block;margin-bottom:4px;color:#168039;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+  .article-section--hire-guide .comparison-table tbody td:nth-child(2):before{content:"A good answer includes"}
+  .article-section--hire-guide .comparison-table tbody td:nth-child(3):before{content:"A reason to slow down"}
+  .article-section--hire-guide .comparison-table tbody tr:last-child td:last-child{border-bottom:0}
+  .article-section--hire-guide .comparison-table tbody tr:hover td{background:#fff}
+}
