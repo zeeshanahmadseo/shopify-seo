@@ -10,8 +10,6 @@ image: "/assets/images/shopify-analytics-sydney-harbour.webp"
 image_alt: "Australian store owner comparing notes from calls with Shopify SEO specialists"
 ---
 
-# How to Hire a Shopify SEO Expert in Australia: 7 Things to Check Before You Choose
-
 If you want to hire a Shopify SEO expert in Australia, finding candidates is the easy part. A quick search returns agency directories, freelance marketplaces and plenty of people calling themselves specialists. The harder part is telling who can improve your store from who can write a convincing pitch.
 
 These seven checks are about the person, not the paperwork: what they can prove, what they ask you, how they handle your data and what they will and won’t promise. Run them on a first call, and apply them equally to freelancers, consultants and agencies. Once you have a quote in hand, how to evaluate a Shopify SEO proposal picks up where this guide stops.
