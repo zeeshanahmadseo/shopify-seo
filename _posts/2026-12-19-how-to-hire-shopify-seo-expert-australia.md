@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "How to Hire a Shopify SEO Expert in Australia: 7 Checks"
+title: "How to Hire a Shopify SEO Expert in Australia: 7 Things to Check Before You Choose"
 seo_title: "How to Hire a Shopify SEO Expert in Australia: 7 Checks"
 h1: "How to Hire a Shopify SEO Expert in Australia: 7 Things to Check Before You Choose"
 date: 2026-12-19
