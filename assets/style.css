@@ -36,3 +36,11 @@
 .article-content .comparison-table tbody tr:last-child th,.article-content .comparison-table tbody tr:last-child td{border-bottom:0}
 .article-content .comparison-table tbody tr:hover td{background:#eef7ee}
 @media(max-width:620px){.article-content .comparison-table-wrap{margin:21px 0 28px;border-radius:11px}.article-content .comparison-table{min-width:690px;font-size:13px}.article-content .comparison-table th,.article-content .comparison-table td{padding:14px 15px}.article-content .comparison-table thead th{font-size:12px}}
+
+
+/* Footer social media icons */
+.footer-social{display:flex;align-items:center;gap:12px}
+.footer-social a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid rgba(255,255,255,.2);border-radius:50%;color:#fff;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.footer-social a:hover{background:#138b22;border-color:#138b22;transform:translateY(-2px)}
+.footer-social svg{display:block;width:17px;height:17px;fill:currentColor}
+@media(max-width:760px){.footer-social{justify-content:center}}
