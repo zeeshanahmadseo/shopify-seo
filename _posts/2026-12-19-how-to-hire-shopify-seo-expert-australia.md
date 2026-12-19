@@ -12,7 +12,7 @@ image_alt: "Australian store owner comparing notes from calls with Shopify SEO s
 
 If you want to hire a Shopify SEO expert in Australia, finding candidates is the easy part. A quick search returns agency directories, freelance marketplaces and plenty of people calling themselves specialists. The harder part is telling who can improve your store from who can write a convincing pitch.
 
-These seven checks are about the person, not the paperwork: what they can prove, what they ask you, how they handle your data and what they will and won’t promise. Run them on a first call, and apply them equally to freelancers, consultants and agencies. Once you have a quote in hand, how to evaluate a Shopify SEO proposal picks up where this guide stops.
+These seven checks are about the person, not the paperwork: what they can prove, what they ask you, how they handle your data and what they will and won’t promise. Run them on a first call, and apply them equally to freelancers, consultants and agencies. Once you have a quote in hand, [how to evaluate a Shopify SEO proposal]({{ '/blog/how-to-evaluate-shopify-seo-proposal/' | relative_url }}) picks up where this guide stops.
 
 A note on where I’m coming from: I’m a freelance Shopify SEO specialist, so I have an interest in this topic. I’ve written the checks to hold up whoever you’re talking to, including me.
 
@@ -62,7 +62,7 @@ The question to ask is what can’t you promise, and what would make you change 
 
 Google’s advice is that your SEO should share the changes they make and explain the reasoning, and that you remain responsible for what the companies you hire do on your behalf. On Shopify that turns into practical habits: theme edits tested on a duplicate before they go live, a written record of what changed and when, and Search Console and Analytics accounts that stay in your name.
 
-Find out who does the work, too. With a freelancer, the person on the call is usually the person editing your store. With an agency, work may pass between several people. Neither is wrong, but you should know which you’re buying, and my guide on when to hire a Shopify SEO specialist compares the options. Ask can I see a change log, and who owns the accounts? Contract terms such as notice periods and who owns the deliverables are covered in the proposal guide.
+Find out who does the work, too. With a freelancer, the person on the call is usually the person editing your store. With an agency, work may pass between several people. Neither is wrong, but you should know which you’re buying, and [my guide on when to hire a Shopify SEO specialist]({{ '/blog/when-to-hire-shopify-seo-specialist-australia/' | relative_url }}) compares the options. Ask can I see a change log, and who owns the accounts? Contract terms such as notice periods and who owns the deliverables are covered in the proposal guide.
 
 ## The seven checks at a glance
 
@@ -121,7 +121,7 @@ Take this table to your calls. Speak to two or three candidates using the same q
 
 If two candidates pass, choose the one whose answers were most specific to your store and whose explanations you could repeat to your own team. A smaller, clearer plan from someone who studied your data beats an ambitious one built on a template. When you hire a Shopify SEO specialist, you are really hiring their judgement, and these checks are the quickest way to test it.
 
-If you’d like to run them on me, send your store URL and what you hope to achieve through the contact page, or read how I work on Shopify SEO for Australian stores. I’ll be upfront about what I can and can’t help with, and there are no guaranteed positions. If you’re still at the basics stage, the Shopify SEO starter guide is a better first step.
+If you’d like to run them on me, send your store URL and what you hope to achieve through the contact page, or read how I work on Shopify SEO for Australian stores. I’ll be upfront about what I can and can’t help with, and there are no guaranteed positions. If you’re still at the basics stage, [the Shopify SEO starter guide]({{ '/blog/shopify-seo-starter-guide/' | relative_url }}) is a better first step.
 
 ## Questions Australian Store Owners Ask Before Hiring
 
