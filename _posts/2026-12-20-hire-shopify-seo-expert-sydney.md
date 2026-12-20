@@ -6,7 +6,7 @@ h1: "Hiring a Shopify SEO Expert in Sydney: Freelancer, Consultant or Agency?"
 description: "Hiring a Shopify SEO expert in Sydney? Compare where to find freelancers, consultants and agencies, whether location matters and how to test fit."
 date: 2026-12-20
 permalink: /blog/hire-shopify-seo-expert-sydney/
-image: "/assets/images/shopify-seo-sydney-featured.webp"
+image: "/assets/images/shopify-analytics-sydney-harbour.webp"
 image_alt: "Shopify store owner reviewing ecommerce analytics from an office overlooking Sydney Harbour"
 ---
 
