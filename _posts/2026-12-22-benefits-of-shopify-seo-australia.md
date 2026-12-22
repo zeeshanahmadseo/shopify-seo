@@ -54,12 +54,19 @@ Google Search Console shows the queries that bring up your pages and which ones 
 
 Most stores don’t need to choose one. Ads and SEO do different jobs.
 
-| Factor | Shopify SEO | Paid ads |
-|---|---|---|
-| Speed | Builds gradually | Can bring visits soon after launch |
-| Cost | Content, fixes and specialist time | Ad spend plus management |
-| When you stop | Pages can keep ranking, but may slip without upkeep | Paid visits stop |
-| Control | No control over positions | More control over budget and targeting |
+<div class="benefits-comparison-wrap">
+<table class="benefits-comparison">
+  <thead>
+    <tr><th scope="col">Factor</th><th scope="col">Shopify SEO</th><th scope="col">Paid ads</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Speed</th><td data-label="Shopify SEO">Builds gradually</td><td data-label="Paid ads">Can bring visits soon after launch</td></tr>
+    <tr><th scope="row">Cost</th><td data-label="Shopify SEO">Content, fixes and specialist time</td><td data-label="Paid ads">Ad spend plus management</td></tr>
+    <tr><th scope="row">When you stop</th><td data-label="Shopify SEO">Pages can keep ranking, but may slip without upkeep</td><td data-label="Paid ads">Paid visits stop</td></tr>
+    <tr><th scope="row">Control</th><td data-label="Shopify SEO">No control over positions</td><td data-label="Paid ads">More control over budget and targeting</td></tr>
+  </tbody>
+</table>
+</div>
 
 Ads make sense for a new launch or a short promotion. SEO suits demand that repeats month after month.
 
