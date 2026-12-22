@@ -14,6 +14,9 @@ permalink: /sitemap.xml
   <url>
     <loc>{{ '/contact.html' | absolute_url | xml_escape }}</loc>
   </url>
+  <url>
+    <loc>{{ '/off-page-seo-expert-australia/' | absolute_url | xml_escape }}</loc>
+  </url>
 
   <!-- Blog articles generated automatically from the _posts collection -->
   {% for post in site.posts %}
