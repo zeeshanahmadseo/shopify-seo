@@ -12,7 +12,7 @@ if (year) year.textContent = new Date().getFullYear();
 
 // Submit the contact form asynchronously so visitors stay on the page
 // while FormSubmit processes the enquiry.
-const contactForm = document.querySelector('.contact-form');
+const contactForm = document.querySelector('.contact-form:not([data-native-submit="true"])');
 if (contactForm) {
   const submitButton = contactForm.querySelector('button[type="submit"]');
   const formStatus = document.getElementById('form-status');
