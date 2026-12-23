@@ -4,6 +4,7 @@ title: "Shopify SEO: A Practical Starter Guide for Store Owners"
 seo_title: "Shopify SEO Guide: A Practical Starting Point"
 description: "Shopify SEO guide for store owners: map search intent, improve product pages, check technical SEO and measure organic search progress."
 date: 2026-12-10
+permalink: /blog/shopify-seo-starter-guide/
 image: /assets/images/shopify-store.jpg
 image_alt: "Shopify ecommerce workspace"
 excerpt: "A practical starting point for Shopify SEO, from choosing the right page for each search to improving product content and checking technical foundations."
