@@ -55,3 +55,35 @@ collections:
       - { label: "Featured Image", name: "image", widget: "image", required: false }
       - { label: "Image Alt Text", name: "image_alt", widget: "string", required: false }
       - { label: "Page Content", name: "body", widget: "markdown" }
+
+  - name: "site-settings"
+    label: "Header & Footer"
+    files:
+      - label: "Navigation, Footer & Social Links"
+        name: "navigation"
+        file: "_data/site_settings.yml"
+        fields:
+          - { label: "Brand Name", name: "brand_name", widget: "string" }
+          - { label: "Brand Subtitle", name: "brand_subtitle", widget: "string" }
+          - { label: "Contact Email", name: "contact_email", widget: "string" }
+          - label: "Header Menu"
+            name: "header_menu"
+            widget: "list"
+            fields:
+              - { label: "Menu Label", name: "label", widget: "string" }
+              - { label: "Link URL", name: "url", widget: "string" }
+              - { label: "Show as Button", name: "button", widget: "boolean", default: false }
+          - label: "Footer Menu"
+            name: "footer_menu"
+            widget: "list"
+            fields:
+              - { label: "Menu Label", name: "label", widget: "string" }
+              - { label: "Link URL", name: "url", widget: "string" }
+          - label: "Social Links"
+            name: "social_links"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "Platform Name", name: "label", widget: "string" }
+              - { label: "Profile URL", name: "url", widget: "string" }
+          - { label: "Copyright Text", name: "copyright_text", widget: "string" }
