@@ -23,7 +23,37 @@
     /* Keep the editor comfortable and visually consistent with the dashboard. */
     #nc-root [class*="AppHeader"]{box-shadow:none}#nc-root [class*="Toolbar"]{font-family:inherit}#nc-root button{font-family:inherit}#nc-root input,#nc-root textarea{font-family:inherit}
     .mobile-menu{display:none;border:0;background:#f0f4fb;border-radius:8px;padding:8px 10px;color:var(--navy);font-size:18px}
-    @media(max-width:1050px){.sidebar{width:220px}.main{margin-left:220px}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.content{padding:26px 22px 45px}.topbar{padding:0 22px}}
+
+    /* Desktop workspace refinements */
+    @media(min-width:1200px){
+      .sidebar{width:270px;padding:26px 17px}
+      .main{margin-left:270px}
+      .topbar{height:78px;padding:0 44px}
+      .content{max-width:1700px;padding:38px 44px 64px}
+      .welcome{margin-bottom:30px}
+      .welcome h1{font-size:32px}
+      .welcome p{font-size:14px}
+      .stats{gap:20px}
+      .stat{min-height:94px;padding:20px 22px}
+      .stat-icon{width:48px;height:48px;font-size:21px}
+      .section-head{margin:32px 0 15px}
+      .section-head h2{font-size:15px}
+      .quick-grid{gap:18px}
+      .quick{padding:20px;min-height:148px}
+      .quick-ico{width:42px;height:42px;font-size:19px}
+      .quick b{font-size:13px}
+      .quick p{font-size:11px;max-width:260px}
+      .cms-title{margin:38px 0 15px}
+      .cms-title h2{font-size:16px}
+      .cms-shell,#nc-root{min-height:78vh}
+    }
+    @media(min-width:1600px){
+      .content{padding-left:56px;padding-right:56px}
+      .topbar{padding-left:56px;padding-right:56px}
+      .quick{min-height:160px;padding:23px}
+      .cms-shell,#nc-root{min-height:82vh}
+    }
+\n    @media(max-width:1050px){.sidebar{width:220px}.main{margin-left:220px}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.content{padding:26px 22px 45px}.topbar{padding:0 22px}}
     @media(max-width:700px){.sidebar{width:260px;transform:translateX(-100%);transition:transform .22s;box-shadow:12px 0 30px #101d3525}.sidebar.open{transform:translateX(0)}.main{margin-left:0}.topbar{height:62px;padding:0 14px}.mobile-menu{display:block}.crumb{margin-right:auto;margin-left:10px}.live{display:none}.content{padding:23px 14px 35px}.welcome{display:block}.welcome h1{font-size:24px}.date-pill{display:inline-block;margin-top:14px}.stats{grid-template-columns:1fr}.quick-grid{grid-template-columns:1fr 1fr;gap:9px}.quick{padding:13px}.cms-shell{border-radius:10px}.top-actions{gap:7px}.view-site{padding:8px 10px;font-size:10px}}
     @media(max-width:390px){.quick-grid{grid-template-columns:1fr}.quick{display:flex;align-items:center;gap:12px}.quick-top{margin:0}.quick p{display:none}}
   </style>
