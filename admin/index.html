@@ -4,37 +4,98 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="theme-color" content="#081f35">
+  <meta name="theme-color" content="#101d35">
   <title>Admin Dashboard | Zeeshan Ahmad</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    *{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#172b40;font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
-    .top{background:linear-gradient(115deg,#081f35,#123c58);color:#fff;padding:18px max(24px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px}
-    .identity{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border-radius:13px;background:#b9e5d1;color:#092b26;display:grid;place-items:center;font-weight:850;font-size:21px}.top strong{display:block;font-size:16px}.top small{display:block;color:#c6d7e5;font-size:12px}
-    .top a{color:#d9f0e5;text-decoration:none;font-size:13px;font-weight:650}
-    main{max-width:1180px;margin:34px auto;padding:0 22px 50px}.welcome{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:22px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#368365}.welcome h1{font-size:clamp(27px,4vw,36px);line-height:1.15;margin:7px 0 8px;color:#102a42}.welcome p{margin:0;color:#607286;max-width:650px}.status{white-space:nowrap;border:1px solid #d5e7de;background:#f0f8f4;color:#26734f;border-radius:999px;padding:8px 13px;font-size:12px;font-weight:750}
-    .quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0 28px}.quick{background:#fff;border:1px solid #e1e8ef;border-radius:15px;padding:17px 18px;box-shadow:0 5px 18px #18344c08}.quick b{display:block;font-size:14px;color:#18334b;margin-bottom:4px}.quick span{font-size:12px;color:#6c7e90}
-    .cms-shell{background:#fff;border:1px solid #e0e7ef;border-radius:18px;overflow:hidden;box-shadow:0 12px 32px #18344c0b;min-height:65vh}#nc-root{min-height:65vh}
-    @media(max-width:700px){main{margin:24px auto;padding:0 14px 35px}.welcome{display:block}.status{display:inline-block;margin-top:14px}.quick-grid{grid-template-columns:1fr;gap:9px}.quick{padding:14px}.top{padding:15px 16px}.top a{font-size:12px}}
+    :root{--navy:#101d35;--navy2:#172946;--blue:#4778e6;--blue-soft:#edf3ff;--ink:#18243a;--muted:#78859a;--line:#e8edf4;--bg:#f5f7fb;--white:#fff;--green:#1b9b72;--shadow:0 8px 28px rgba(23,41,70,.06)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 "DM Sans",Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit;text-decoration:none}.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:252px;background:linear-gradient(180deg,var(--navy),#142640);color:#d9e3f2;padding:22px 15px;display:flex;flex-direction:column;z-index:20}
+    .brand{display:flex;align-items:center;gap:12px;padding:3px 10px 25px;border-bottom:1px solid #ffffff18}.brand-mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#9dc4ff,#6489e9);display:grid;place-items:center;color:#10203b;font-weight:800;font-size:21px;box-shadow:0 5px 16px #0002}.brand b{display:block;color:#fff;font-size:14px;letter-spacing:.1px}.brand small{display:block;color:#9cacc2;font-size:11px;margin-top:2px}
+    .nav-label{padding:25px 12px 9px;color:#8495af;font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}.nav{display:grid;gap:5px}.nav a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:9px;color:#c0ccdc;font-size:13px;font-weight:600;transition:.18s}.nav a:hover,.nav a.active{background:#ffffff14;color:#fff}.nav a.active{box-shadow:inset 3px 0 #81a8ff}.nav-ico{width:20px;text-align:center;font-size:16px;opacity:.95}.sidebar-bottom{margin-top:auto;padding:15px 10px 4px;border-top:1px solid #ffffff18}.profile{display:flex;align-items:center;gap:10px}.avatar{width:34px;height:34px;border-radius:50%;background:#dbe8ff;color:#27416d;display:grid;place-items:center;font-weight:800}.profile b{display:block;color:#fff;font-size:12px}.profile small{display:block;color:#9cacc2;font-size:10px}
+    .main{margin-left:252px;min-height:100vh}.topbar{height:72px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px;position:sticky;top:0;z-index:10}.crumb{font-size:12px;color:var(--muted)}.crumb strong{color:var(--ink);font-weight:700}.top-actions{display:flex;align-items:center;gap:12px}.live{display:flex;align-items:center;gap:7px;color:#4e647e;font-size:11px;font-weight:700;background:#f5f8fc;padding:8px 11px;border-radius:8px}.dot{width:7px;height:7px;border-radius:50%;background:#24b47e}.view-site{background:var(--navy);color:#fff;padding:9px 14px;border-radius:8px;font-size:11px;font-weight:700;box-shadow:0 4px 10px #101d3520}.content{max-width:1500px;margin:auto;padding:31px 34px 55px}.welcome{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:24px}.eyebrow{font-size:10px;color:var(--blue);font-weight:800;letter-spacing:1.6px;text-transform:uppercase}.welcome h1{font-size:27px;letter-spacing:-.7px;line-height:1.2;margin:6px 0 7px;color:#14233b}.welcome p{margin:0;color:var(--muted);font-size:13px}.date-pill{border:1px solid var(--line);background:#fff;color:#65738a;padding:8px 12px;border-radius:8px;font-size:11px;font-weight:700;white-space:nowrap}
+    .section-head{display:flex;justify-content:space-between;align-items:center;margin:26px 0 12px}.section-head h2{font-size:14px;margin:0;color:#23324b}.section-head span{font-size:11px;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.stat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px 18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:14px}.stat-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:19px}.stat:nth-child(1) .stat-icon{background:#edf3ff;color:#4778e6}.stat:nth-child(2) .stat-icon{background:#eaf8f3;color:#15966d}.stat:nth-child(3) .stat-icon{background:#fff4e9;color:#d88736}.stat b{display:block;font-size:13px;color:#25344c}.stat small{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+    .quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.quick{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:var(--shadow);transition:transform .18s,border-color .18s}.quick:hover{transform:translateY(-2px);border-color:#b9cafa}.quick-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.quick-ico{width:36px;height:36px;border-radius:10px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;font-size:17px}.arrow{color:#a0adbf;font-size:17px}.quick b{display:block;font-size:12px;color:#24344d}.quick p{margin:4px 0 0;color:var(--muted);font-size:10px;line-height:1.5}
+    .cms-title{display:flex;justify-content:space-between;align-items:center;margin:31px 0 12px}.cms-title h2{font-size:15px;margin:0}.cms-title span{font-size:11px;color:var(--muted)}.cms-shell{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;min-height:66vh;box-shadow:var(--shadow)}#nc-root{min-height:66vh}
+    /* Keep the editor comfortable and visually consistent with the dashboard. */
+    #nc-root [class*="AppHeader"]{box-shadow:none}#nc-root [class*="Toolbar"]{font-family:inherit}#nc-root button{font-family:inherit}#nc-root input,#nc-root textarea{font-family:inherit}
+    .mobile-menu{display:none;border:0;background:#f0f4fb;border-radius:8px;padding:8px 10px;color:var(--navy);font-size:18px}
+    @media(max-width:1050px){.sidebar{width:220px}.main{margin-left:220px}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.content{padding:26px 22px 45px}.topbar{padding:0 22px}}
+    @media(max-width:700px){.sidebar{width:260px;transform:translateX(-100%);transition:transform .22s;box-shadow:12px 0 30px #101d3525}.sidebar.open{transform:translateX(0)}.main{margin-left:0}.topbar{height:62px;padding:0 14px}.mobile-menu{display:block}.crumb{margin-right:auto;margin-left:10px}.live{display:none}.content{padding:23px 14px 35px}.welcome{display:block}.welcome h1{font-size:24px}.date-pill{display:inline-block;margin-top:14px}.stats{grid-template-columns:1fr}.quick-grid{grid-template-columns:1fr 1fr;gap:9px}.quick{padding:13px}.cms-shell{border-radius:10px}.top-actions{gap:7px}.view-site{padding:8px 10px;font-size:10px}}
+    @media(max-width:390px){.quick-grid{grid-template-columns:1fr}.quick{display:flex;align-items:center;gap:12px}.quick-top{margin:0}.quick p{display:none}}
   </style>
 </head>
 <body>
-  <header class="top">
-    <div class="identity"><div class="mark">Z</div><div><strong>Zeeshan Ahmad</strong><small>Website Management Workspace</small></div></div>
-    <a href="../" target="_blank" rel="noopener">View Website ↗</a>
-  </header>
-  <main>
-    <section class="welcome">
-      <div><div class="eyebrow">Control Centre</div><h1>Website Admin Dashboard</h1><p>Manage your website content, SEO details, navigation menus, footer links and social profiles from one place.</p></div>
-      <span class="status">● CMS workspace</span>
-    </section>
-    <section class="quick-grid" aria-label="Dashboard features">
-      <div class="quick"><b>Content Management</b><span>Create, edit and publish blogs and website pages.</span></div>
-      <div class="quick"><b>SEO Controls</b><span>Update SEO titles, meta descriptions, headings and URLs.</span></div>
-      <div class="quick"><b>Site Navigation</b><span>Edit header menu, footer menu, email and social links.</span></div>
-    </section>
-    <section class="cms-shell"><div id="nc-root"></div></section>
-  </main>
-  <script src="https://cdn.jsdelivr.net/npm/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#dashboard">
+      <span class="brand-mark">Z</span><span><b>Zeeshan Ahmad</b><small>Website Control Panel</small></span>
+    </a>
+    <div class="nav-label">Workspace</div>
+    <nav class="nav" aria-label="Admin navigation">
+      <a class="active" href="#dashboard" data-nav="dashboard"><span class="nav-ico">▦</span>Dashboard</a>
+      <a href="#/collections/blog" data-nav="blog"><span class="nav-ico">▤</span>Blog Posts</a>
+      <a href="#/collections/pages" data-nav="pages"><span class="nav-ico">▧</span>Website Pages</a>
+      <a href="#/media" data-nav="media"><span class="nav-ico">▣</span>Media Library</a>
+    </nav>
+    <div class="nav-label">Website Appearance</div>
+    <nav class="nav" aria-label="Website settings">
+      <a href="#/collections/site-settings" data-nav="settings"><span class="nav-ico">⚙</span>Header & Footer</a>
+    </nav>
+    <div class="sidebar-bottom"><div class="profile"><span class="avatar">Z</span><span><b>Administrator</b><small>Content Management</small></span></div></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+      <div class="crumb">Workspace <span style="color:#c4ccda">/</span> <strong id="crumbName">Dashboard</strong></div>
+      <div class="top-actions"><span class="live"><i class="dot"></i> Website connected</span><a class="view-site" href="../" target="_blank" rel="noopener">View Website ↗</a></div>
+    </header>
+    <main class="content" id="dashboard">
+      <section class="welcome">
+        <div><div class="eyebrow">Admin workspace</div><h1>Welcome back!</h1><p>Manage your website content, SEO and appearance from one simple dashboard.</p></div>
+        <span class="date-pill">✦ &nbsp; Your website control centre</span>
+      </section>
+      <div class="section-head"><h2>Content overview</h2><span>Choose an area to manage</span></div>
+      <section class="stats">
+        <div class="stat"><span class="stat-icon">▤</span><span><b>Blog Management</b><small>Create, edit and publish articles</small></span></div>
+        <div class="stat"><span class="stat-icon">▧</span><span><b>Page Management</b><small>Update your website pages</small></span></div>
+        <div class="stat"><span class="stat-icon">⚙</span><span><b>Site Appearance</b><small>Menus, footer and social links</small></span></div>
+      </section>
+      <div class="section-head"><h2>Quick access</h2><span>Open a management section</span></div>
+      <section class="quick-grid">
+        <a class="quick" href="#/collections/blog" data-nav="blog"><div class="quick-top"><span class="quick-ico">▤</span><span class="arrow">↗</span></div><b>Manage Blog Posts</b><p>Add new articles, edit content, SEO fields and featured images.</p></a>
+        <a class="quick" href="#/collections/pages" data-nav="pages"><div class="quick-top"><span class="quick-ico">▧</span><span class="arrow">↗</span></div><b>Manage Website Pages</b><p>Create and update your website pages and page SEO.</p></a>
+        <a class="quick" href="#/media" data-nav="media"><div class="quick-top"><span class="quick-ico">▣</span><span class="arrow">↗</span></div><b>Media Library</b><p>Upload and select images for your website content.</p></a>
+        <a class="quick" href="#/collections/site-settings" data-nav="settings"><div class="quick-top"><span class="quick-ico">⚙</span><span class="arrow">↗</span></div><b>Header & Footer</b><p>Edit navigation, social profiles and contact email.</p></a>
+      </section>
+      <div class="cms-title"><h2>Content editor</h2><span>Changes are saved to your website repository</span></div>
+      <section class="cms-shell"><div id="nc-root"></div></section>
+    </main>
+  </div>
+</div>
+<script>
+  const sidebar=document.getElementById('sidebar');
+  const menu=document.getElementById('mobileMenu');
+  menu.addEventListener('click',()=>sidebar.classList.toggle('open'));
+  const labels={dashboard:'Dashboard',blog:'Blog Posts',pages:'Website Pages',media:'Media Library',settings:'Header & Footer'};
+  function syncNav(){
+    const hash=location.hash;
+    let key='dashboard';
+    if(hash.includes('/collections/blog'))key='blog';
+    else if(hash.includes('/collections/pages'))key='pages';
+    else if(hash.includes('/collections/site-settings'))key='settings';
+    else if(hash.includes('/media'))key='media';
+    document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('active',a.dataset.nav===key));
+    document.getElementById('crumbName').textContent=labels[key];
+    if(key!=='dashboard')document.querySelector('.cms-title').scrollIntoView({behavior:'smooth',block:'start'});
+    sidebar.classList.remove('open');
+  }
+  document.querySelectorAll('[data-nav]').forEach(a=>a.addEventListener('click',()=>setTimeout(syncNav,50)));
+  window.addEventListener('hashchange',syncNav);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/decap-cms@^3.0.0/dist/decap-cms.js"></script>
 </body>
 </html>
