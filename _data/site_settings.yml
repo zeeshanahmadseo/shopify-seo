@@ -1,0 +1,33 @@
+brand_name: "Zeeshan Ahmad"
+brand_subtitle: "Shopify SEO Expert"
+contact_email: "zeeshanahmed.seo@gmail.com"
+header_menu:
+  - label: "Home"
+    url: "/"
+    button: false
+  - label: "Blog"
+    url: "/blog.html"
+    button: false
+  - label: "Contact"
+    url: "/contact.html"
+    button: false
+  - label: "Get a Free Consultation"
+    url: "/contact.html"
+    button: true
+footer_menu:
+  - label: "Home"
+    url: "/"
+  - label: "Blog"
+    url: "/blog.html"
+  - label: "Contact"
+    url: "/contact.html"
+social_links:
+  - label: "LinkedIn"
+    url: "https://www.linkedin.com/in/zeeshan-ahmad-seo-expert/"
+  - label: "Instagram"
+    url: "https://www.instagram.com/zeeshanahmad7512/"
+  - label: "TikTok"
+    url: "https://www.tiktok.com/@zeeshan.seo1"
+  - label: "Facebook"
+    url: "https://www.facebook.com/zeeshanseo12"
+copyright_text: "All rights reserved."
