@@ -1,7 +1,6 @@
 backend:
   name: turbo-github
-  # Replace this with the Site ID from your Decap Turbo dashboard.
-  turbo_site_id: REPLACE_WITH_DECAP_TURBO_SITE_ID
+  turbo_site_id: b39cb6f0-6346-4978-8606-3929879ce64d
   branch: main
 
 media_folder: "assets/images/uploads"
