@@ -70,4 +70,14 @@ $("imageUrl").oninput=()=>{featuredImage=$("imageUrl").value.trim();$("imagePrev
 $("title").oninput=()=>{if(!$("slug").dataset.touched)$("slug").value=slugify($("title").value);updateSEO();status("Unsaved changes")};$("slug").oninput=()=>{$("slug").dataset.touched="1";updateSEO()};["seoTitle","description","h1"].forEach(id=>$(id).oninput=updateSEO);
 $("editor").addEventListener("keyup",saveSelection);$("editor").addEventListener("mouseup",saveSelection);
 $("date").value=new Date().toISOString().slice(0,10);updateSEO();
+
+function bind(id,fn){const el=$(id);if(el)el.addEventListener("click",e=>{e.preventDefault();Promise.resolve(fn(e)).catch(err=>toast(err.message||String(err)))})}
+bind("connect",async()=>{const value=$("token").value.trim();if(!value){$("loginError").textContent="Please enter your GitHub token.";return}token=value;$("loginError").textContent="Connecting…";try{const repo=await api("");if(repo.full_name.toLowerCase()!=="zeeshanahmadseo/shopify-seo")throw Error("Token connected to the wrong repository.");await api("/contents/_posts?ref="+BRANCH);$("login").classList.add("hidden");$("loginError").textContent="";status("Connected to "+repo.full_name);await loadPosts()}catch(e){token="";$("loginError").textContent="Connection failed: "+e.message}});
+bind("navPosts",async()=>{show("posts");await loadPosts()});bind("newFromList",()=>newPost());bind("navNew",()=>newPost());bind("backToPosts",async()=>{show("posts");await loadPosts()});bind("refresh",()=>loadPosts());bind("publishBtn",()=>save(false));bind("rightPublish",()=>save(false));bind("draftBtn",()=>save(true));bind("rightDraft",()=>save(true));bind("previewBtn",()=>preview());bind("logout",()=>{token="";posts=[];$("login").classList.remove("hidden");status("Not connected");$("postsTable").innerHTML='<tr><td colspan="4" class="empty">Connect your repository to load blogs.</td></tr>'});
+if($("searchPosts"))$("searchPosts").addEventListener("input",renderPosts);
+if($("totalCount"))$("totalCount").parentElement.addEventListener("click",()=>{statusFilter="all";renderPosts()});
+if($("publishedCount"))$("publishedCount").parentElement.addEventListener("click",()=>{statusFilter="published";renderPosts()});
+if($("draftCount"))$("draftCount").parentElement.addEventListener("click",()=>{statusFilter="drafts";renderPosts()});
+if(!token)$("login").classList.remove("hidden");
+
 </script></body></html>
