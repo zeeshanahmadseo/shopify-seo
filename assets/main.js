@@ -45,7 +45,23 @@ if (contactForm) {
         throw new Error(result.message || 'Your message could not be submitted. Please try again.');
       }
 
-      window.location.href = 'thank-you.html';
+      // Record a lead only after FormSubmit confirms successful delivery.
+      const redirectToThanks = () => {
+        if (window.__leadRedirected) return;
+        window.__leadRedirected = true;
+        window.location.href = 'thank-you.html';
+      };
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'generate_lead', {
+          event_category: 'contact',
+          event_label: 'Shopify SEO enquiry',
+          event_callback: redirectToThanks,
+          event_timeout: 2000
+        });
+        window.setTimeout(redirectToThanks, 2200);
+      } else {
+        redirectToThanks();
+      }
     } catch (error) {
       if (formStatus) formStatus.textContent = error.message || 'Something went wrong. Please try again.';
       submitButton.disabled = false;
