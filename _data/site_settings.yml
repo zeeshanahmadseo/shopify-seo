@@ -11,7 +11,7 @@ header_menu:
   - label: "Contact"
     url: "/contact.html"
     button: false
-  - label: "Get a Free Consultation"
+  - label: "Send Me Your Store Details"
     url: "/contact.html"
     button: true
 footer_menu:
