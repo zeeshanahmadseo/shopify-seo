@@ -5,6 +5,10 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-BM68E73PVV');
+    if (!sessionStorage.getItem('shopify_seo_lead_sent')) {
+      gtag('event', 'generate_lead', {method: 'website_contact_form'});
+      sessionStorage.setItem('shopify_seo_lead_sent', '1');
+    }
   </script>
   <!-- End Google tag -->
   <!-- Google Tag Manager -->
