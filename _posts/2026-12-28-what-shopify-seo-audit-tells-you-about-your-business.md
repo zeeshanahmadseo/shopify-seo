@@ -1,4 +1,5 @@
 ---
+image: /assets/images/shopify-seo-audit-business.png
 layout: post
 title: "What Does a Shopify SEO Audit Actually Tell You About Your Business?"
 h1: "What Does a Shopify SEO Audit Actually Tell You About Your Business?"
